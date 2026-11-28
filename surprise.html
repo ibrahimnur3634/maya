@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maya | A World Made For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="surprise-page">
+
+    <div class="stars"></div>
+    <div class="blue-particles" id="blueParticles" aria-hidden="true"></div>
+
+    <main class="cinematic">
+
+        <p class="eyebrow">✦ THE UNIVERSE HAS SOMETHING TO SAY ✦</p>
+
+        <div class="silver-line"></div>
+
+        <p class="dedication">TO THE ONE WHO MAKES MY WORLD BEAUTIFUL</p>
+
+        <h1 class="hero-title">
+            You Are My<br>
+            <span>Favorite Everything.</span>
+        </h1>
+
+        <p class="hero-description">
+            In a world filled with billions of people,
+            somehow my heart found its favorite person.
+            And that person is you, Maya.
+        </p>
+
+        <section class="music-player" aria-label="Our special song music player">
+            <div class="music-player-heading">
+                <span class="music-note" aria-hidden="true">♫</span>
+                <div>
+                    <p class="player-label">A MOMENT FOR US</p>
+                    <h2 class="song-title">Our Special Song</h2>
+                </div>
+            </div>
+
+            <div class="sound-wave" id="soundWave" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="player-controls">
+                <button
+                    class="play-toggle"
+                    id="playToggle"
+                    type="button"
+                    aria-label="Play Our Special Song"
+                    aria-pressed="false"
+                >
+                    <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5v14l11-7z"></path>
+                    </svg>
+                    <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 5h4v14H7zM15 5h4v14h-4z"></path>
+                    </svg>
+                </button>
+
+                <div class="progress-area">
+                    <div class="time-display">
+                        <span id="elapsedTime">0:00</span>
+                        <span id="totalTime">0:00</span>
+                    </div>
+                    <input
+                        class="progress-slider"
+                        id="progressSlider"
+                        type="range"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        value="0"
+                        aria-label="Song progress"
+                    >
+                </div>
+
+                <label class="volume-control">
+                    <span aria-hidden="true">VOL</span>
+                    <input
+                        id="volumeSlider"
+                        type="range"
+                        min="0"
+                        max="1"
+                        step="0.01"
+                        value="0.8"
+                        aria-label="Volume"
+                    >
+                </label>
+            </div>
+            <p class="player-status" id="playerStatus" aria-live="polite">
+                Press play when you're ready.
+            </p>
+
+            <audio
+                id="songAudio"
+                preload="metadata"
+                src="Music/Vybz%20Kartel%20-%20Say%20A%20Praya(Lyric%20Video)%20-%20EPIC_MUNCHIES.mp3"
+            ></audio>
+        </section>
+
+        <div class="heart-symbol">♡</div>
+
+        <button class="discover-button" onclick="revealMessage()">
+            DISCOVER YOUR SURPRISE
+            <span>✧</span>
+        </button>
+
+        <section class="love-reveal" id="loveReveal">
+
+            <p class="eyebrow">A MESSAGE FROM MY HEART</p>
+
+            <h2>Dear Maya,</h2>
+
+            <p>
+                I didn't need a special occasion to celebrate you.
+                I didn't need a calendar to remind me how precious
+                you are.
+            </p>
+
+            <p>
+                I simply wanted to create something beautiful,
+                something that would remind you that you are loved,
+                appreciated and thought about.
+            </p>
+
+            <p>
+                You are not just someone in my life.
+                You are someone who makes life feel more beautiful.
+            </p>
+
+            <h2 class="final-love">And I choose you. Always. ♡</h2>
+
+            <p class="signature">With all my love.</p>
+
+        </section>
+
+        <section class="experience-section reveal-section" aria-labelledby="letterHeading">
+            <div class="section-intro">
+                <p class="dedication">A FEW WORDS, JUST FOR YOU</p>
+                <h2 class="section-title" id="letterHeading">A letter from the heart</h2>
+                <p class="section-description">
+                    A small reminder, folded into something beautiful.
+                </p>
+            </div>
+
+            <div class="envelope-scene">
+                <button
+                    class="envelope"
+                    id="envelopeButton"
+                    type="button"
+                    aria-label="Open your letter from someone who thinks the world of you"
+                    aria-expanded="false"
+                    aria-controls="loveLetter"
+                >
+                    <span class="envelope-back" aria-hidden="true"></span>
+                    <span class="envelope-letter" aria-hidden="true">
+                        <span>For Maya</span>
+                        <span class="envelope-letter-mark">With affection</span>
+                    </span>
+                    <span class="envelope-pocket" aria-hidden="true"></span>
+                    <span class="envelope-flap" aria-hidden="true"></span>
+                    <span class="envelope-seal" aria-hidden="true">✦</span>
+                </button>
+                <p class="envelope-hint" id="envelopeHint">Tap the envelope to open your letter</p>
+            </div>
+
+            <article class="love-letter" id="loveLetter" aria-hidden="true" hidden>
+                <div class="letter-paper">
+                    <p class="letter-greeting">Dear Maya,</p>
+
+                    <p>
+                        I don't know if words will ever be enough to explain how special you are to me.
+                    </p>
+
+                    <p>
+                        But today, I wanted to do something different. Something beautiful. Something that would remind you that somewhere in this world, there is someone who thinks about you, appreciates you, and genuinely wishes to see you smile.
+                    </p>
+
+                    <p>
+                        You don't need a special occasion to deserve something beautiful.
+                    </p>
+
+                    <p>
+                        Your presence matters. Your smile matters. And the little things that make you who you are matter more than you might realize.
+                    </p>
+
+                    <p>
+                        If this little world makes you smile, then every second spent creating it was worth it.
+                    </p>
+
+                    <p>Never forget how special you are.</p>
+
+                    <p class="letter-signature">
+                        With affection,<br>
+                        Someone who thinks the world of you.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="experience-section stars-section reveal-section" aria-labelledby="starsHeading">
+            <div class="section-intro">
+                <p class="dedication">TEN LITTLE REMINDERS</p>
+                <h2 class="section-title" id="starsHeading">A little light for you</h2>
+                <p class="section-description">
+                    Choose a star. Each one holds a thought you deserve to hear.
+                </p>
+            </div>
+
+            <div class="appreciation-stars" role="group" aria-label="Ten appreciation notes">
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 1" aria-pressed="false"><span aria-hidden="true">✦</span><small>01</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 2" aria-pressed="false"><span aria-hidden="true">✦</span><small>02</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 3" aria-pressed="false"><span aria-hidden="true">✦</span><small>03</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 4" aria-pressed="false"><span aria-hidden="true">✦</span><small>04</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 5" aria-pressed="false"><span aria-hidden="true">✦</span><small>05</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 6" aria-pressed="false"><span aria-hidden="true">✦</span><small>06</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 7" aria-pressed="false"><span aria-hidden="true">✦</span><small>07</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 8" aria-pressed="false"><span aria-hidden="true">✦</span><small>08</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 9" aria-pressed="false"><span aria-hidden="true">✦</span><small>09</small></button>
+                <button class="appreciation-star" type="button" aria-label="Reveal appreciation note 10" aria-pressed="false"><span aria-hidden="true">✦</span><small>10</small></button>
+            </div>
+
+            <div class="star-message" id="starMessage" aria-live="polite" aria-atomic="true">
+                <span class="star-message-mark" aria-hidden="true">✧</span>
+                <p>Choose a star to find a little reminder waiting for you.</p>
+            </div>
+        </section>
+
+        <footer>
+            MADE WITH LOVE · JUST FOR MAYA
+        </footer>
+
+    </main>
+
+    <script src="experience.js"></script>
+    <script>
+        const songAudio = document.getElementById("songAudio");
+        const playToggle = document.getElementById("playToggle");
+        const soundWave = document.getElementById("soundWave");
+        const progressSlider = document.getElementById("progressSlider");
+        const elapsedTime = document.getElementById("elapsedTime");
+        const totalTime = document.getElementById("totalTime");
+        const volumeSlider = document.getElementById("volumeSlider");
+        const playerStatus = document.getElementById("playerStatus");
+
+        function formatTime(seconds) {
+            if (!Number.isFinite(seconds)) {
+                return "0:00";
+            }
+
+            const minutes = Math.floor(seconds / 60);
+            const remainingSeconds = Math.floor(seconds % 60);
+            return `${minutes}:${String(remainingSeconds).padStart(2, "0")}`;
+        }
+
+        function updateProgress() {
+            if (!Number.isFinite(songAudio.duration) || songAudio.duration <= 0) {
+                return;
+            }
+
+            const progress = (songAudio.currentTime / songAudio.duration) * 100;
+            progressSlider.value = progress;
+            progressSlider.style.setProperty("--progress", `${progress}%`);
+            elapsedTime.textContent = formatTime(songAudio.currentTime);
+        }
+
+        playToggle.addEventListener("click", function() {
+            if (songAudio.paused) {
+                playerStatus.textContent = "Getting your song ready...";
+                songAudio.play().catch(function() {
+                    playerStatus.textContent =
+                        "The song couldn't be played. Please check that the music file is available.";
+                });
+            } else {
+                songAudio.pause();
+            }
+        });
+
+        songAudio.addEventListener("play", function() {
+            playToggle.classList.add("is-playing");
+            playToggle.setAttribute("aria-label", "Pause Our Special Song");
+            playToggle.setAttribute("aria-pressed", "true");
+            soundWave.classList.add("is-playing");
+            playerStatus.textContent = "Playing just for you.";
+        });
+
+        songAudio.addEventListener("pause", function() {
+            playToggle.classList.remove("is-playing");
+            playToggle.setAttribute("aria-label", "Play Our Special Song");
+            playToggle.setAttribute("aria-pressed", "false");
+            soundWave.classList.remove("is-playing");
+            if (!songAudio.ended) {
+                playerStatus.textContent = "Paused.";
+            }
+        });
+
+        songAudio.addEventListener("ended", function() {
+            playerStatus.textContent = "A little moment, just for you.";
+        });
+
+        songAudio.addEventListener("loadedmetadata", function() {
+            totalTime.textContent = formatTime(songAudio.duration);
+            updateProgress();
+        });
+
+        songAudio.addEventListener("timeupdate", updateProgress);
+
+        songAudio.addEventListener("error", function() {
+            playerStatus.textContent =
+                "The song couldn't be loaded. Please check that the music file is available.";
+        });
+
+        progressSlider.addEventListener("input", function() {
+            if (Number.isFinite(songAudio.duration) && songAudio.duration > 0) {
+                songAudio.currentTime =
+                    (Number(progressSlider.value) / 100) * songAudio.duration;
+                updateProgress();
+            }
+        });
+
+        volumeSlider.addEventListener("input", function() {
+            songAudio.volume = Number(volumeSlider.value);
+        });
+        songAudio.volume = Number(volumeSlider.value);
+
+        function revealMessage() {
+            const message = document.getElementById("loveReveal");
+
+            message.classList.add("show");
+
+            message.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    </script>
+
+</body>
+</html>
